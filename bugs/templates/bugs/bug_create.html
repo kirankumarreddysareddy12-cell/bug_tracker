@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Bug</title>
+</head>
+<body>
+
+<h2>Create New Bug</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title:</label><br>
+    <input type="text" name="title"><br><br>
+
+    <label>Description:</label><br>
+    <textarea name="description"></textarea><br><br>
+
+    <label>Priority:</label><br>
+    <input type="text" name="priority"><br><br>
+
+    <label>Assigned To:</label><br>
+    <input type="text" name="assigned_to"><br><br>
+
+    <button type="submit">Save Bug</button>
+</form>
+
+<br>
+<a href="/">Back to Bug List</a>
+
+</body>
+</html>
